@@ -1,0 +1,43 @@
+# IDE
+.vscode/
+.idea/
+
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints
+
+# Logs & Error Outputs
+logs/
+*.log
+error*.txt
+output*.txt
+test_*.txt
+test_new_model.txt
+test_domain.txt
+mock_artifacts.py
+
+# Keep requirements.txt and txt based explanations if any, but ignore all generated specific .txt logs
+!requirements.txt
+
+# Local data and datasets
+# (Datasets are large but the user requested the whole project uploaded)
+
+# Model weights and Results figures will be tracked so the project works out-of-the-box
+
+results/explainability/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+advanced_url_dataset.csv
+advance_url_dataset2.csv
